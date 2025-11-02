@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "City Gate",
+    "thumb": "assets/images/gallery4.webp",
+    "alt": "Neon city gate"
+  },
+  {
+    "id": 2,
+    "title": "Overpass",
+    "thumb": "assets/images/gallery5.jpg",
+    "alt": "Neon overpass"
+  },
+  {
+    "id": 3,
+    "title": "Night Drift",
+    "thumb": "assets/images/gallery3.jpg",
+    "alt": "Night drift"
+  },
+  {
+    "id": 4,
+    "title": "Circuit",
+    "thumb": "assets/images/gallery7.jpg",
+    "alt": "Circuit lights"
+  },
+  {
+    "id": 5,
+    "title": "Tunnel",
+    "thumb": "assets/images/gallery10.webp",
+    "alt": "Neon tunnel"
+  },
+   {
+    "id": 6,
+    "title": "Tunnel",
+    "thumb": "assets/images/gallery6.jpg",
+    "alt": "Neon tunnel"
+  },
+   {
+    "id": 7,
+    "title": "Tunnel",
+    "thumb": "assets/images/gallery8.webp",
+    "alt": "Neon tunnel"
+  },
+   {
+    "id": 8,
+    "title": "Tunnel",
+    "thumb": "assets/images/gallery9.jpg",
+    "alt": "Neon tunnel"
+  }
+]

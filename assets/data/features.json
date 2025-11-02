@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Cyber City Races",
+    "desc": "Speed through neon-lit streets with AI opponents.",
+    "icon": "bi-lightning-fill"
+  },
+  {
+    "id": 2,
+    "title": "Upgradeable Vehicles",
+    "desc": "Boost your ride with futuristic mods.",
+    "icon": "bi-gear-fill"
+  },
+  {
+    "id": 3,
+    "title": "Multiplayer Mode",
+    "desc": "Challenge friends and top the leaderboard.",
+    "icon": "bi-controller"
+  },
+  {
+    "id": 4,
+    "title": "Dynamic Weather",
+    "desc": "Rain, fog, and neon storms alter handling.",
+    "icon": "bi-cloud-rain"
+  }
+]

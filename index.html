@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEON RIFT — Gaming Landing Page</title>
+  <meta name="description" content="NEON RIFT — Race the city, beat the void." />
+  <meta name="keywords" content="neon rift, cyberpunk racing, game landing page, neon game, leaderboard, characters, gallery" />
+  <link rel="icon" href="assets/images/nyx.png" type="image/png" />
+  <meta property="og:title" content="NEON RIFT — Gaming Landing Page" />
+  <meta property="og:description" content="Race the city, beat the void. Choose your pilot, climb the leaderboard, and own the night." />
+  <meta property="og:image" content="assets/images/gallery4.webp" />
+  <meta property="og:type" content="website" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark navbar-expand-lg neon-nav fixed-top py-2">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html#hero">
+      <span class="brand-dot"></span>
+      <span class="fw-bold">NEON RIFT</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto align-items-lg-center small">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="characters.html">Characters</a></li>
+        <li class="nav-item"><a class="nav-link" href="leaderboard.html">Leaderboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-neon" href="#trailer"><i class="bi bi-play-fill me-2"></i>Play Now</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+          <button id="musicToggle" class="btn btn-outline-neon" type="button" title="Music"><i class="bi bi-music-note-beamed"></i></button>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="hero" class="hero position-relative text-center text-white d-flex align-items-center justify-content-center">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="assets/images/herovideo2.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="container position-relative z-1">
+      <h1 class="display-4 display-md-3 fw-bold neon-title mb-3 reveal">NEON RIFT</h1>
+      <p class="lead text-white-50 mb-4 reveal" style="max-width:680px;margin:0 auto;">Race the city, beat the void.</p>
+      <div class="d-flex gap-3 justify-content-center reveal">
+        <a href="#trailer" class="btn btn-neon btn-lg"><i class="bi bi-controller me-2"></i>Play Now</a>
+        <a href="#trailer" class="btn btn-outline-neon btn-lg"><i class="bi bi-play-circle me-2"></i>Watch Trailer</a>
+      </div>
+      <div class="scroll-hint mt-5 small text-white-50"><i class="bi bi-chevron-double-down"></i></div>
+    </div>
+  </header>
+
+  <!-- FEATURES -->
+  <section id="features" class="py-5 section-border">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Game Features</h2>
+        <p class="text-white-50 reveal">Built for speed, strategy, and style.</p>
+      </div>
+      <div id="featuresGrid" class="row g-4"></div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Characters</h2>
+        <p class="text-white-50 reveal">Choose your pilot. Master the rift.</p>
+      </div>
+      <div id="charactersGrid" class="row g-4"></div>
+      <div class="text-center mt-4"><a href="characters.html" class="btn btn-outline-neon">View All Characters</a></div>
+    </div>
+  </section>
+
+  <!-- LEADERBOARD -->
+  <section id="leaderboard" class="py-5 section-border">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between mb-3 flex-wrap gap-2">
+        <h2 class="section-title m-0 reveal">Leaderboard</h2>
+        <span class="badge text-bg-dark border border-neon">Live Top Scores</span>
+      </div>
+      <div class="table-responsive reveal">
+        <table class="table table-dark table-hover align-middle neon-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Player</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody"></tbody>
+        </table>
+      </div>
+      <div class="text-center mt-2"><a href="leaderboard.html" class="btn btn-outline-neon btn-sm">See Full Board</a></div>
+    </div>
+  </section>
+
+  <!-- MINI GALLERY -->
+  <section id="mini-gallery" class="py-5">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between mb-3 flex-wrap gap-2">
+        <h2 class="section-title m-0 reveal">Gallery</h2>
+        <a href="gallery.html" class="btn btn-outline-neon btn-sm">Open Gallery</a>
+      </div>
+      <div id="homeGallery" class="row g-3"></div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap" class="py-5 section-border">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Roadmap</h2>
+        <p class="text-white-50 reveal">What’s coming to the Rift.</p>
+      </div>
+      <div id="roadmapWrap" class="row g-4"></div>
+    </div>
+  </section>
+
+  <!-- NEON RIFT CITY MAP -->
+  <section id="map" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Neon Rift City Map</h2>
+        <p class="text-white-50 reveal">Key districts and hotspots.</p>
+      </div>
+      <div class="map-wrap reveal position-relative">
+        <img src="assets/images/map.jpg" alt="City map" class="img-fluid w-100 rounded-3"/>
+        <i class="bi bi-geo-alt-fill map-pin" style="left:22%;top:38%" data-bs-toggle="tooltip" title="Nova District — Medium"></i>
+        <i class="bi bi-geo-alt-fill map-pin" style="left:56%;top:52%" data-bs-toggle="tooltip" title="Vanta Harbor — Hard"></i>
+        <i class="bi bi-geo-alt-fill map-pin" style="left:78%;top:28%" data-bs-toggle="tooltip" title="Aurora Heights — Easy"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAILER -->
+  <section id="trailer" class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 reveal">
+          <div class="ratio ratio-16x9 trailer-wrap">
+            <iframe src="https://youtu.be/t5BftZHeTdA?si=0S5XOIwRroahfl9R" title="NEON RIFT Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center text-lg-start reveal">
+          <h2 class="section-title">Feel the Rush</h2>
+          <p class="text-white-50 mb-4">Adrenaline-soaked races through a glowing cyber city. Upgrade your ride, outplay rivals, and climb the boards.</p>
+          <a href="contact.html" class="btn btn-neon"><i class="bi bi-lightning-charge me-2"></i>Join the Beta</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME LORE -->
+  <section id="lore" class="py-5 section-border">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Game Lore</h2>
+        <p class="text-white-50 reveal">Unravel the city’s past and rise through the factions.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-12 col-md-4 reveal">
+          <div class="card-neon h-100 p-3 d-flex">
+            <div class="d-flex align-items-start gap-3"><i class="bi bi-book-fill fs-3 text-cyan"></i>
+              <div><h5 class="mb-1">Story</h5><p class="text-white-50 small mb-0">Lost tech. Rogue AIs. A city split by the Rift.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <div class="card-neon h-100 p-3 d-flex">
+            <div class="d-flex align-items-start gap-3"><i class="bi bi-people-fill fs-3 text-cyan"></i>
+              <div><h5 class="mb-1">Factions</h5><p class="text-white-50 small mb-0">Syndicates fight for grid control.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <div class="card-neon h-100 p-3 d-flex">
+            <div class="d-flex align-items-start gap-3"><i class="bi bi-trophy-fill fs-3 text-cyan"></i>
+              <div><h5 class="mb-1">Arenas</h5><p class="text-white-50 small mb-0">Race districts with unique hazards.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">FAQ</h2>
+      </div>
+      <div class="accordion" id="faqAcc">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="h1"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c1">What is NEON RIFT?</button></h2>
+          <div id="c1" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body text-white-50">A fast-paced neon racer set in a cyber city.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="h2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c2">Is there multiplayer?</button></h2>
+          <div id="c2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body text-white-50">Yes, competitive and co-op modes are planned.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- COMMUNITY -->
+  <section id="community" class="py-5 section-border">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="section-title reveal">Community</h2>
+        <p class="text-white-50 reveal">Join us on Discord, Twitch, and more.</p>
+      </div>
+      <div class="row g-3 justify-content-center">
+        <div class="col-12 col-md-4 reveal">
+          <a class="card-neon d-block p-3 text-decoration-none" href="#"><i class="bi bi-discord me-2"></i>Discord</a>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <a class="card-neon d-block p-3 text-decoration-none" href="#"><i class="bi bi-twitch me-2"></i>Twitch</a>
+        </div>
+        <div class="col-12 col-md-4 reveal">
+          <a class="card-neon d-block p-3 text-decoration-none" href="#"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="py-4 small text-center text-white-50">
+    <div class="container">
+      <div class="mb-2 d-flex gap-3 justify-content-center">
+        <a class="social" href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a class="social" href="#" aria-label="Discord"><i class="bi bi-discord"></i></a>
+        <a class="social" href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        <a class="social" href="#" aria-label="Twitch"><i class="bi bi-twitch"></i></a>
+      </div>
+      <div> <span id="year"></span> NEON RIFT. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <audio id="bgm" src="assets/audio/bgm.mp3" loop></audio>
+  <button id="toTop" class="to-top" aria-label="Scroll to top"><i class="bi bi-arrow-up-circle"></i></button>
+
+  <div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-body p-0">
+          <img id="lbImg" src="" alt="Preview" class="img-fluid w-100" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

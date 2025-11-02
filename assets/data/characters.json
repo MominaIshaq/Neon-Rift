@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "Astra",
+    "role": "Runner",
+    "bio": "Fastest pilot in the void.",
+    "speed": 9,
+    "power": 6,
+    "image": "assets/images/astra2.png"
+  },
+  {
+    "id": 3,
+    "name": "Nyx",
+    "role": "Hacker",
+    "bio": "Bends traffic and traps the grid.",
+    "speed": 8,
+    "power": 7,
+    "image": "assets/images/nyx.png"
+  },
+  {
+    "id": 2,
+    "name": "Rex Volt",
+    "role": "Bruiser",
+    "bio": "Crushes rivals with raw torque.",
+    "speed": 6,
+    "power": 9,
+    "image": "assets/images/rex volt.png"
+  },
+  {
+    "id": 4,
+    "name": "Zero",
+    "role": "Ghost",
+    "bio": "Silent driver who leaves only neon trails.",
+    "speed": 8,
+    "power": 6,
+    "image": "assets/images/zero.png"
+  },
+  {
+    "id": 5,
+    "name": "Kuno",
+    "role": "Assault",
+    "bio": "Swift strikes and perfect cornering.",
+    "speed": 9,
+    "power": 7,
+    "image": "assets/images/kuno.png"
+  },
+  {
+    "id": 6,
+    "name": "Mara",
+    "role": "Defender",
+    "bio": "Shields allies and rams threats.",
+    "speed": 7,
+    "power": 8,
+    "image": "assets/images/mara2.png"
+  },
+  {
+    "id": 7,
+    "name": "Echo",
+    "role": "Tech",
+    "bio": "Optimizes engines mid-race.",
+    "speed": 7,
+    "power": 7,
+    "image": "assets/images/echo.png"
+  }
+]
